@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(test:*)",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm run:*)",
+      "Bash(curl:*)",
+      "Bash(npm install:*)",
+      "Bash(lsof:*)",
+      "Bash(npx next:*)",
+      "WebFetch(domain:www.yunaisolution.com)",
+      "Bash(open:*)",
+      "Bash(rm:*)",
+      "mcp__slack__slack_read_thread",
+      "Bash(claude mcp:*)"
+    ]
+  }
+}

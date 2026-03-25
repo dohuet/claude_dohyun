@@ -1,0 +1,24 @@
+{
+  "enabledPlugins": {
+    "vibe-sunsang@gptaku-plugins": true,
+    "kkirikkiri@gptaku-plugins": true,
+    "deep-research@gptaku-plugins": true,
+    "show-me-the-prd@gptaku-plugins": true,
+    "skillers-suda@gptaku-plugins": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/anthropics/claude-plugins-official.git"
+      }
+    },
+    "gptaku-plugins": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/fivetaku/gptaku_plugins.git"
+      }
+    }
+  },
+  "skipDangerousModePermissionPrompt": true
+}
